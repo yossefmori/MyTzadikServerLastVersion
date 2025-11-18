@@ -1,0 +1,65 @@
+﻿{
+   "CodeGenerationMode": 0,
+   "ContextClassName": "MyZadikContext",
+   "ContextNamespace": null,
+   "DefaultDacpacSchema": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "ModelNamespace": null,
+   "OutputContextPath": "SQLServer\\Context",
+   "OutputPath": "SQLServer\\Models",
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "MyTzadikDAL",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 0,
+   "SelectedToBeGenerated": 0,
+   "Tables": [
+      {
+         "Name": "[dbo].[Users]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[AppendHistory]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetHistoryByUserId]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetTomb]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetTombs]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[GetUserLogin]",
+         "ObjectType": 1
+      },
+      {
+         "Name": "[dbo].[RegisterUser]",
+         "ObjectType": 1
+      }
+   ],
+   "UiHint": "DESKTOP-BJ8M3AP.MyZadik",
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": false,
+   "UseDbContextSplitting": false,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoConstructor": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UseSchemaFolders": false,
+   "UseSpatial": false,
+   "UseT4": false
+}

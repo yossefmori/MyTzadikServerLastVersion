@@ -1,0 +1,12 @@
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.csproj.AssemblyReference.cache
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.AssemblyInfoInputs.cache
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.AssemblyInfo.cs
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.csproj.CoreCompileInputs.cache
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\bin\Debug\net5.0\MyTzadikDAL.deps.json
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\bin\Debug\net5.0\MyTzadikDAL.dll
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\bin\Debug\net5.0\ref\MyTzadikDAL.dll
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\bin\Debug\net5.0\MyTzadikDAL.pdb
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.dll
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\ref\MyTzadikDAL.dll
+C:\My Projects\MyTzadik\Server\MyTzadikDAL\obj\Debug\net5.0\MyTzadikDAL.pdb
